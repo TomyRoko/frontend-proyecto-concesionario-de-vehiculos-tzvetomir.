@@ -44,15 +44,15 @@ function VehiculoForm({ onCreateVehiculo, onUpdateVehiculo, vehiculo, isSaving }
       alert("Por favor, Ingrese un modelo.");
       return;
     }
-    if (!form.anio.trim()) {
+    if (!form.anio) {
       alert("Por favor, Ingrese un año.");
       return;
     }
-    if (!form.kilometraje.trim()) {
+    if (!form.kilometraje) {
       alert("Por favor, Ingrese un kilometraje.");
       return;
     }
-    if (!form.precio.trim()) {
+    if (!form.precio) {
       alert("Por favor, Ingrese un precio.");
       return;
     }
